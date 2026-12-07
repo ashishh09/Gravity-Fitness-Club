@@ -1,0 +1,6 @@
+{
+  "name": "Gravity Fitness Club",
+  "description": "Gravity Fitness Club (ग्रॅविटी फिटनेस क्लब) in Bibwewadi, Pune — strength training, weight training, cardio, functional workouts, Zumba, and fitness community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
